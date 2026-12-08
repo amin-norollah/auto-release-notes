@@ -147,3 +147,7 @@ This project is open source and available under the MIT License. Feel free to us
 ## Support
 
 For questions, issues, or contributions, please refer to the project repository or create an issue with detailed information about your use case.
+
+---
+
+Made by [Amin Norollah](https://norollah.com). More of my apps and free tools: [toyfox.app](https://toyfox.app/en/).
